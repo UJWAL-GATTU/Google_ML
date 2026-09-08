@@ -1,0 +1,17 @@
+{
+  "name": "Google ML Crash Course",
+  "install": "bash .cursor/install.sh",
+  "terminals": [
+    {
+      "name": "jupyter-lab",
+      "command": "cd /workspace && source .venv/bin/activate && jupyter lab --no-browser --ip=0.0.0.0 --port=8888 --ServerApp.token='' --ServerApp.password='' --ServerApp.allow_origin='*'",
+      "description": "JupyterLab server for editing and running the notebooks in ml/cc/exercises. Open http://localhost:8888/lab."
+    }
+  ],
+  "ports": [
+    {
+      "name": "jupyterlab",
+      "port": 8888
+    }
+  ]
+}
